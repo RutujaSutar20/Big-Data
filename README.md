@@ -8,13 +8,13 @@
 
 **COMPANY**: CODTECH IT SOLUTIONS
 
-**NAME**: Avishkar Vidhate
+**NAME**: Rutuja Sutar
 
-**INTERN ID**: CITS68
+**INTERN ID**: CMUW8MTF02
 
 **DOMAIN**: DATA ANALYTICS
 
-**DURATION**: 6 WEEKS
+**DURATION**: 4 WEEKS
 
 **MENTOR**: NEELA SANTOSH KUMAR
 
@@ -222,7 +222,7 @@ E-Commerce-Big-Data-Analysis/
 
 # 👨‍💻 Author
 
-**Avishkar Vidhate**
+**Rutuja Sutar**
 
 MBA – Business Analytics
 
